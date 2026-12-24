@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "borme": {
+      "url": "https://mcp.mapasocietario.es/mcp",
+      "oauth": {
+        "clientId": "1mweO3k9MGZ3VlxZ"
+      }
+    }
+  }
+}

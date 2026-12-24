@@ -1,0 +1,33 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "mapa-societario",
+  "displayName": "Mapa Societario",
+  "version": "1.0.0",
+  "description": "Search Spanish companies and their directors in the BORME, the official company register gazette, since 2009: filings, sole shareholders, linked companies and connections through board seats.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Look up a Spanish company in BORME and summarize its status, share capital, sole shareholder, and current officers",
+    "Trace how two Spanish companies or directors are connected through board seats",
+    "Show the BORME filing timeline and corporate network for a Spanish company"
+  ],
+  "author": {
+    "name": "Mapa Societario",
+    "email": "mapasocietario@ncdata.eu",
+    "url": "https://mapasocietario.es"
+  },
+  "homepage": "https://mapasocietario.es",
+  "keywords": [
+    "spain",
+    "borme",
+    "registro-mercantil",
+    "spanish-companies",
+    "corporate-registry",
+    "corporate-network",
+    "officers",
+    "due-diligence",
+    "compliance",
+    "mcp"
+  ],
+  "repository": "https://github.com/anbrme/mapa-societario-antigravity-plugin",
+  "license": "MIT"
+}
