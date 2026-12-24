@@ -22,6 +22,23 @@ Read-only Model Context Protocol (MCP) plugin for **Mapa Societario** (`https://
 
 Also exposes the `company_story` MCP prompt for end-to-end story preparation.
 
+## Installation
+
+With the Antigravity CLI, run:
+
+```bash
+agy plugin install https://github.com/anbrme/mapa-societario-antigravity-plugin
+```
+
+Then sign in:
+
+- **Antigravity App:** restart the app, open **Plugins > Installed > Mapa Societario**, and sign in to the `borme` server.
+- **Antigravity CLI:** open `/plugin`, expand `mapa-societario` under **Installed**, and choose **Sign in**.
+
+Your browser opens the Mapa Societario sign-in page, where you can also create a free account. Start a new conversation and ask, for example, "Who currently runs Repsol?"
+
+To remove the plugin, run `agy plugin uninstall mapa-societario`.
+
 ## Authentication & Quotas
 
 - **Sign-in:** OAuth 2.1 with PKCE in your browser, at `clerk.mapasocietario.es`. The client ID in `mcp_config.json` is public; there is no client secret.
